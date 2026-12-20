@@ -1,0 +1,1 @@
+Turns an invoice list in Calc into PDF invoices, one per invoice number. Tools > Add-Ons > Invoice PDFs. Works offline.
